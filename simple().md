@@ -27,4 +27,4 @@ Currently this does the following:
 
 
 ### Example and Test
-A test sketch compares circle() with ellipse(): [https://github.com/makeyourownalgorithmicart/simple.js/blob/master/examples/sketch_defaults.js](https://github.com/makeyourownalgorithmicart/simple.js/blob/master/examples/sketch_defaults.js)
+A test sketch demonstrates these defaults: [https://github.com/makeyourownalgorithmicart/simple.js/blob/master/examples/sketch_defaults.js](https://github.com/makeyourownalgorithmicart/simple.js/blob/master/examples/sketch_defaults.js)
