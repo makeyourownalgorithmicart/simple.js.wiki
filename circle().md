@@ -6,7 +6,7 @@ Initial research suggests more people find the **diameter** a more comfortable c
 ### Details
 `circle(x, y, diameter)`
 
-Draws a circle with a diameter of `diameter`, with it's centre at `(x,y)`. 
+Draws a circle with a diameter of `diameter`, with its centre at `(x,y)`. 
 
 ### Example and Test
 A test sketch compares circle() with ellipse(): [https://github.com/makeyourownalgorithmicart/simple.js/blob/master/examples/sketch_circle.js](https://github.com/makeyourownalgorithmicart/simple.js/blob/master/examples/sketch_circle.js)
