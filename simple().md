@@ -24,7 +24,7 @@ Currently this does the following:
 * sets `background('lightgrey')`
 * sets `fill('yellow')`
 
-Use only within `setup()`.
+
 
 ### Example and Test
 A test sketch compares circle() with ellipse(): [https://github.com/makeyourownalgorithmicart/simple.js/blob/master/examples/sketch_defaults.js](https://github.com/makeyourownalgorithmicart/simple.js/blob/master/examples/sketch_defaults.js)
