@@ -21,7 +21,7 @@ There are two uses of `randomNumber()`.
 randomNumber(n)
 ```
 
-Returns a whole number between 0 and n, where the result could be 0 or `n`. 
+Returns a whole number between 0 and `n`, where the result could be 0 or `n`. 
 
 ```
 randomNumber(a,b)
