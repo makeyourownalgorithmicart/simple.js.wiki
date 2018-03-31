@@ -13,7 +13,9 @@ This function aims to set better beginner-friendly defaults.
 It would be nice to transparently change these defaults without the need for user intervention or any additional code in user sketches. Sadly this doesn't seem possible. A compromise is to create a function `simple()` to be called from the main sketch's `setup()` function.
 
 ```
-setup()
+function setup() {
+  simple()
+}
 ```
 
 Currently this does the following:
@@ -21,6 +23,8 @@ Currently this does the following:
 * sets `strokeWeight(2)`
 * sets `background('lightgrey')`
 * sets `fill('yellow')`
+
+Use only within `setup()`.
 
 ### Example and Test
 A test sketch compares circle() with ellipse(): [https://github.com/makeyourownalgorithmicart/simple.js/blob/master/examples/sketch_defaults.js](https://github.com/makeyourownalgorithmicart/simple.js/blob/master/examples/sketch_defaults.js)
