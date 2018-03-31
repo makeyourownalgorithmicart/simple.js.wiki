@@ -16,7 +16,7 @@ It isn't possible to implement this easily in Javascript sadly do we'll have to 
 repeat(n, my_function)
 ```
 
-Repeats `n` times, a supplied function `my_function` . 
+Repeats `n` times, a supplied function `my_function` . You will have to provide the `my_function` yourself.
 
 ### Example and Test
 A test sketch demonstrates repeating a function `my_circle` 5 times: [https://github.com/makeyourownalgorithmicart/simple.js/blob/master/examples/sketch_repeat.js](https://github.com/makeyourownalgorithmicart/simple.js/blob/master/examples/sketch_repeat.js)
