@@ -22,7 +22,7 @@ Repeats `n` times, a supplied function `my_function` . You will have to provide 
 ```
 repeat(start, end, step, my_function)
 ```
-Repeats the supplied function `my_function` passing it a parameter that starts at `start`, ends at `end`, increasing in steps of `step`. The supplied `my_function` must accept a single parameter, this loop counter, which it can choose to use or ignore. 
+Repeats the supplied function `my_function` passing it a parameter that starts at `start`, ends at `end`, increasing in steps of `step`. The parameter's values will include `start` and `end`. The supplied `my_function` must accept a single parameter, this loop counter, which it can choose to use or ignore. 
 
 ### Example and Test
 A test sketch demonstrates repeating a function `my_circle` 5 times. 
