@@ -1,5 +1,5 @@
 ### What is simple.js?
-Simple.js is a library to make **p5js** even easier for new and young coders.
+**Simple.js** is a library to make **p5js** even easier for new and young coders.
 
 
 ### Why simple.js?
