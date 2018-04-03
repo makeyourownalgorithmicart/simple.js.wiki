@@ -1,3 +1,5 @@
+![simplejs logo](https://github.com/makeyourownalgorithmicart/simple.js/blob/master/logo/simplejs_logo.png)
+
 ### What is simple.js?
 **Simple.js** is a library to make **p5js** even easier for new and young coders.
 
