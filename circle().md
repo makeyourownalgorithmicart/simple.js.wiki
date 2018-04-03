@@ -4,6 +4,7 @@ Some learners find the word **ellipse** a little off-putting. The youngest child
 Initial research suggests more people find the **diameter** a more comfortable concept than the **radius** when thinking about a circle's size.
 
 ### Details
+![circle diagram](https://github.com/makeyourownalgorithmicart/simple.js/blob/master/wiki_images/simplejs_circle.png)
 ```
 circle(x, y, diameter)
 ```
