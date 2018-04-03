@@ -19,4 +19,9 @@ See the other wiki pages for details and explanation for each change.
 
 
 ### Idea
-The idea of this library was due to a helpful suggestion on the issues section of the p5js github repository: [https://github.com/processing/p5.js/issues/2305](https://github.com/processing/p5.js/issues/2305)
+The idea of this library was due to a helpful suggestion on the issues section of the p5js github repository: 
+- [https://github.com/processing/p5.js/issues/2305](https://github.com/processing/p5.js/issues/2305)
+
+Thoughts were blogged:
+- [http://makeyourownalgorithmicart.blogspot.co.uk/2018/03/p5-simplejs.html](http://makeyourownalgorithmicart.blogspot.co.uk/2018/03/p5-simplejs.html)
+- [http://makeyourownalgorithmicart.blogspot.co.uk/2018/03/p5-simplejs-update.html](http://makeyourownalgorithmicart.blogspot.co.uk/2018/03/p5-simplejs-update.html)
