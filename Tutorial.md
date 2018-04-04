@@ -348,7 +348,7 @@ It's a really simple **draw()** function, with what looks like only one instruct
 
 ![repeat(10, myflower)](https://github.com/makeyourownalgorithmicart/simple.js/blob/master/tutorial/simplejs_tutorial_8.png)
 
-The power of coding is starting show itself. To draw **100** flowers we simply change that *10* to a *100*. Here's the full code:
+The power of coding is starting show itself. To draw **100** flowers we simply change that **10** to a **100**. Here's the full code:
 
 ```
 function setup() {
