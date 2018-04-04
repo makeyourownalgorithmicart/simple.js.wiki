@@ -448,7 +448,7 @@ function my_flower(x) {
 }
 ```
 
-We can see there is now an **x** inside the brackets when we define the function. That means the function is expecting one piece of information to be passed to it. Inside the function, we have changed the code that works out the flower location. Before **x** and **y** were random numbers. Now **y** is simply set to 300, half way down the canvas. What about **x**? A variable named **x** is created automatically when the function is used, and the value of **x** will be whatever is passed to the function. For example, if we used `my_function(10)` then **x** inside the function will be **10**. 
+We can see there is now an **x** inside the brackets when we define the function. That means the function is expecting one piece of information to be passed to it. Inside the function, we have changed the code that works out the flower location. Before **x** and **y** were random numbers. Now **y** is simply set to **300**, half way down the canvas. What about **x**? A variable named **x** is created automatically when the function is used, and the value of **x** will be whatever is passed to the function. For example, if we used `my_function(10)` then **x** inside the function will be **10**. 
 
 Let's try this. The following shows just the changed **draw()** function.
 
