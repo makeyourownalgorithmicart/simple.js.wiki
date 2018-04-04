@@ -284,7 +284,6 @@ function setup() {
 
 
 function draw() {
-
   // draw 5 flowers
   my_flower();
   my_flower();
@@ -313,25 +312,38 @@ Here's the result:
 
 ![my_flower() function](https://github.com/makeyourownalgorithmicart/simple.js/blob/master/tutorial/simplejs_tutorial_7.png)
 
-outisde fns
+We've just packaged up some code so that it can be re-used. And we've re-used it five times. Neat!
 
-others reuse
+In larger projects, it's common for functions to be re-used by other coders. Whenever we use a **p5js** function we're re-using code that someone else kindly wrote.
 
 ***
 
-### 8. Draw 100 Randomly Placed Circles
-Let's draw lots of circles. In fact let's draw 100 small circles, all placed randomly on the canvas.
+### 8. Draw 100 Randomly Placed Flowers
+Let's draw lots of flowers. In fact let's draw **100** flowers, all placed randomly on the canvas.
 
-We could do what we did above, and write out **circle()** instructions 100 times. That would be very boring and make our code huge. There must be a better way?
+We could write code where we individually write out the instructions for **100** flowers, with each one having **4** circles - that that's **400** circles in total! That would be a very laborious and error-prone way of coding. Surely there's a better way?
 
 There is a better way. We can ask our computer to repeat a set of instructions as many times as we want.
 
-Have a look at the following:
+Have a look at the following and see if you can work out what it does:
 
 ```
-repeat(5, my_function)
+repeat(10, my_flower)
 ```
 
-We can work out that the command that tells our computer to get ready to repeat stuff is **repeat()**. You can also see that we tell it how many times to repeat stuff with a number. In the above code we've set this to **5**. That was easy enough.
+The name of the instruction **repeat** suggests it repeats stuff. What does it repeat, and how often? That **10** looks like the number of repetitions we want. And that **my_flower** suggests that it is the function **my_flower** that's repeated **10** times. 
 
-Where do we put the instructions we want to repeat? You can see in that code something called `my_function`. That's the name of set of instructions we want to repeat. But where are the instructions?
+You'd be correct. 
+
+Look at the following **draw()** function:
+
+```
+function draw() {
+  // draw 10 flowers
+  repeat(10, my_flower);
+}
+```
+
+It's a really simple **draw()** function, with what looks like only one instruction `repeat(10 my_flower)`. That's all that's needed to draw that flower **10** times. 
+
+![repeat(10, myflower)](https://github.com/makeyourownalgorithmicart/simple.js/blob/master/tutorial/simplejs_tutorial_8.png)
