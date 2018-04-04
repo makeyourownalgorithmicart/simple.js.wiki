@@ -218,7 +218,7 @@ Cool! We can see the circles do have random sizes, but we can also see the circl
 
 ***
 
-### 7. Package Up Code To Make It Re-Usable
+### 7. Make Code Re-Usable
 Sometimes we'll write code that we like so much that we'll want to use it again and again. It would be good if we could **re-use** useful code without having to type it all out again every time we want to use it.
 
 We can do that by packaging up the code and giving it a name. Then, every time we want to *re-use* that code, we just call it by that name.
@@ -248,6 +248,72 @@ The next bit of code draws four small circles of size **20** at locations just a
 Here's what one run of the code looks like. Another run will put the flower at a different location because the **(x,y)** will be different.
 
 ![flower](https://github.com/makeyourownalgorithmicart/simple.js/blob/master/tutorial/simplejs_tutorial_6.png)
+
+Now imagine we love that flower so much that we want to package up the code and give it name. These code packages are called **functions**. We've seen functions before - the setup() and draw() sections we've been using are functions. In pretty much everything we use in **p5js** is a function - **circle()** is a function, so is **square()**. 
+
+Let's make our own function. Have a look at the following code:
+
+```
+function my_flower() {
+  // random location (x,y)
+  var x = randomNumber(800);
+  var y = randomNumber(600);
+
+  // four petals
+  circle(x+10, y, 20);
+  circle(x-10, y, 20);
+  circle(x, y+10, 20);
+  circle(x, y-10, 20);
+}
+```
+
+We can see the instruction `function mayflower()` used to create a new function and name it **my_flower**. We've put our flower drawing code inside the curley brackets `{ }`, simply copied and pasted from above. 
+
+That's it! That's pretty much all there is to packaging up our own code so we can re-use it. 
+
+To use this new **my_flower()** function we just use its name whenever we want to run all that packaged code. The following full program that shows us using **my_flower()** five times inside the **draw()** function.
+
+```
+function setup() {
+  // create a canvas
+  createCanvas(800, 600);
+
+  // simple.js defaults
+  simple();
+}
+
+
+function draw() {
+
+  // draw 5 flowers
+  my_flower();
+  my_flower();
+  my_flower();
+  my_flower();
+  my_flower();
+}
+
+
+function my_flower() {
+  // random location (x,y)
+  var x = randomNumber(800);
+  var y = randomNumber(600);
+
+  // four petals
+  circle(x+10, y, 20);
+  circle(x-10, y, 20);
+  circle(x, y+10, 20);
+  circle(x, y-10, 20);
+}
+```
+
+Two things worth noticing about that code. The first is that the **draw()** function is now fairly empty, all it contains are the five references to **my_flower()**. That's because we've moved the bulk of the work to the function **my_flower()**. The second is that the **my_flower()** function is defined outside **draw()**. In fact it sits on it's own in the program, as an equal to the **setup()** and **draw()** functions.
+
+Here's the result:
+
+![my_flower() function](https://github.com/makeyourownalgorithmicart/simple.js/blob/master/tutorial/simplejs_tutorial_7.png)
+
+outisde fns
 
 others reuse
 
