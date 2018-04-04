@@ -12,7 +12,6 @@ function setup() {
 
 }
 
-
 function draw() {
 
 }
@@ -80,7 +79,6 @@ function setup() {
   simple();
 }
 
-
 function draw() {
   // draw circle
   circle(400, 300, 200);
@@ -115,7 +113,6 @@ function setup() {
   simple();
 }
 
-
 function draw() {
   // draw square
   square(300, 200, 200);
@@ -127,4 +124,34 @@ Here's what the result looks like:
 ![square on canvas](https://github.com/makeyourownalgorithmicart/simple.js/blob/master/tutorial/simplejs_tutorial_2.png)
 
 Nice!
+
+***
+
+### 5. Draw a Random Sized Circle
+Let's add some unpredictability into our drawing. 
+
+Let's draw that simple circle again, just like before, but this time we won't say what the size the circle should be. Instead we'll use the **randomNumber()** instruction to pick a random number for the size.
+
+The **randomNumber()** instruction needs to be told from what range to pick a random number. If we want the size of the circle to be anything from 0 up to 200, we use `randomNumber(200)`. This could pick 0, or it might choose 7, or 134, or 200, or 199 ... we can't predict what it will choose. The only thing we do know is that the number will never be less that 0, and never be more than 200.
+
+You can see the **randomNumber()** instruction being used where the **circle()** instruction expects the diameter. 
+
+```
+function setup() {
+  // create a canvas
+  createCanvas(800, 600);
+
+  // simple.js defaults
+  simple();
+}
+
+function draw() {
+  // draw circle of random size
+  circle(400, 300, randomNumber(200));
+}
+```
+
+Because the size of the circle is now a random number, the result will be different every time we run the program. Here are the results of running it four times.
+
+![random circle size](https://github.com/makeyourownalgorithmicart/simple.js/blob/master/tutorial/simplejs_tutorial_3.png)
 
