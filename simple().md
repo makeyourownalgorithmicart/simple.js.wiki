@@ -9,6 +9,10 @@ Examples include:
 
 This function aims to set better beginner-friendly defaults.
 
+
+***
+
+
 ### Details
 It would be nice to transparently change these defaults without the need for user intervention or any additional code in user sketches. Sadly this doesn't seem possible. A compromise is to create a function `simple()` to be called from the main sketch's `setup()` function.
 
@@ -24,6 +28,8 @@ Currently this does the following:
 * sets `background('lightgrey')`
 * sets `fill('yellow')`
 
+
+***
 
 
 ### Example and Test
