@@ -347,3 +347,60 @@ function draw() {
 It's a really simple **draw()** function, with what looks like only one instruction `repeat(10 my_flower)`. That's all that's needed to draw that flower **10** times. 
 
 ![repeat(10, myflower)](https://github.com/makeyourownalgorithmicart/simple.js/blob/master/tutorial/simplejs_tutorial_8.png)
+
+The power of coding is starting show itself. To draw **100** flowers we simply change that *10* to a *100*. Here's the full code:
+
+```
+function setup() {
+  // create a canvas
+  createCanvas(800, 600);
+
+  // simple.js defaults
+  simple();
+}
+
+
+function draw() {
+  // draw 10 flowers
+  repeat(100, my_flower);
+}
+
+
+function my_flower() {
+  // random location (x,y)
+  var x = randomNumber(800);
+  var y = randomNumber(600);
+
+  // four petals
+  circle(x+10, y, 20);
+  circle(x-10, y, 20);
+  circle(x, y+10, 20);
+  circle(x, y-10, 20);
+}
+```
+
+And the results:
+
+![repeat(100, my_flower)](https://github.com/makeyourownalgorithmicart/simple.js/blob/master/tutorial/simplejs_tutorial_9.png)
+
+That's very busy! 
+
+Before we leave this section, let's show how functions can be useful in a different way. That drawing has the flowers placed randomly all over the canvas, and some of the flowers are on or over the edges of the canvas. Let's fix this. To do that we just need to have a lower and upper limit on the random numbers used for the flower coordinates. All we need to do is change the **my_flower()** code as shown:
+
+```
+// random location (x,y) but away from the edge
+var x = randomNumber(100, 700);
+var y = randomNumber(100,500);
+```
+
+Because the horizontal location of a flower **x** must be between **100** and **700** it is kept away from the left and right edges of the canvas. The same idea applies to the vertical **y** coordinate.
+
+The important thing is that by changing the actual definition of **my_flower()** we affect all code that uses this function. Here's what the new results look like:
+
+![updated my_flower()](https://github.com/makeyourownalgorithmicart/simple.js/blob/master/tutorial/simplejs_tutorial_10.png)
+
+We can see that every single flower is affected by the small change we made to **my_flower()**. Coding by breaking your project into smaller functions is a good habit. Smaller bits of code are easier to work with, less prone to error, and any fixes automatically filter through to anyone using those functions.
+
+***
+
+### 9. Let's Draw A Row of 1
