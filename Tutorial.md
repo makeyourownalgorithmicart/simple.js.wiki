@@ -39,7 +39,7 @@ You can see the **createCanvas()** instruction is placed inside **setup()** beca
 
 If we save these changes and reload our sketch, our browser won't show anything. The canvas is there, but it's invisible. This is something that **simple.js** can help with. 
 
-We can ask **simple.js** to set some beginner-friendly options in **setup** using the **simple()** instruction like this:
+We can ask **simple.js** to set some beginner-friendly options in **setup()** using the **simple()** instruction like this:
 
 ```
 function setup() {
