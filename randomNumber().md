@@ -14,6 +14,10 @@ For beginners it would be much easier to have a function which picks whole numbe
 
 A further complexity for new coders is the inconsistency of limits. `random(5)` could return 0 but never return 5. This is counter-intuitive for new coders.
 
+
+***
+
+
 ### Details
 There are two uses of `randomNumber()`.
 
@@ -28,6 +32,10 @@ randomNumber(a,b)
 ```
 
 Returns a whole number between `a` and `b`, where the result could be `a` or `b`.
+
+
+***
+
 
 ### Example and Test
 A test sketch compares `random()`, `randomNumber(N)` and `randomNumber(a,b)`. [https://github.com/makeyourownalgorithmicart/simple.js/blob/master/examples/sketch_randomNumber.js](https://github.com/makeyourownalgorithmicart/simple.js/blob/master/examples/sketch_randomNumber.js)
