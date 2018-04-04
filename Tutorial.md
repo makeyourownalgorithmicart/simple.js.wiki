@@ -132,7 +132,9 @@ Let's add some unpredictability into our drawing.
 
 Let's draw that simple circle again, just like before, but this time we won't say what the size the circle should be. Instead we'll use the **randomNumber()** instruction to pick a random number for the size.
 
-The **randomNumber()** instruction needs to be told from what range to pick a random number. If we want the size of the circle to be anything from 0 up to 200, we use `randomNumber(200)`. This could pick 0, or it might choose 7, or 134, or 200, or 199 ... we can't predict what it will choose. The only thing we do know is that the number will never be less that 0, and never be more than 200.
+The **randomNumber()** instruction needs to be told from what range to pick a random number. If we want the size of the circle to be anything from 0 up to 200, we use `randomNumber(200)`. This could pick 0, or it might choose 7, or 134, or 200, or 199 ... we can't predict what it will choose. The only thing we do know is that the number will never be less that 0, and never be more than 200. 
+
+The number picked by **randomNumber()** will always be a whole number, sometimes called an **integer**.
 
 You can see the **randomNumber()** instruction being used where the **circle()** instruction expects the diameter. 
 
@@ -155,3 +157,115 @@ Because the size of the circle is now a random number, the result will be differ
 
 ![random circle size](https://github.com/makeyourownalgorithmicart/simple.js/blob/master/tutorial/simplejs_tutorial_3.png)
 
+We can see circles of different sizes - randomly chosen sizes in, fact.
+
+
+***
+
+
+### 6. Draw Random Sized Circles - But Not Too Small
+Let's draw a row of four circles with each one having a randomly chosen size .. but a size that isn't too small.
+
+What we mean is that the size is still chosen at random, but this time the range has a lower limit as well as an upper limit. That means the randomly chosen size can't be smaller than the lower limit. 
+
+Let's take this in steps. For the first step, let's draw a row of circles of the same size **100**. We learned how to draw circles earlier in this tutorial. 
+
+Here's the code, showing just the **draw()** section, because the **setup()** hasn't changed from before.
+
+```
+function draw() {
+	// draw a row of circle of size 100
+	circle(200, 300, 100);
+	circle(300, 300, 100);
+	circle(400, 300, 100);
+	circle(500, 300, 100);
+	circle(600, 300, 100);
+}
+```
+
+And here's the resulting row of circles.
+
+![row of circles](https://github.com/makeyourownalgorithmicart/simple.js/blob/master/tutorial/simplejs_tutorial_4.png)
+
+Now lets change the code so the size of the circles is anything between **50** and **100**. We can do this by using the **randomNumber()** instruction in a new way. We can provide it with two numbers, the lower and upper limit of the range we want it to pick a random number from. This means we'll be using `randomNumber(50,100)`.
+
+Here's the full program:
+
+```
+function setup() {
+	// create a canvas
+	createCanvas(800, 600);
+
+	// simple.js defaults
+	simple();
+}
+
+function draw() {
+	// draw circle of random size
+	circle(200, 300, randomNumber(50,100));
+	circle(300, 300, randomNumber(50,100));
+	circle(400, 300, randomNumber(50,100));
+	circle(500, 300, randomNumber(50,100));
+	circle(600, 300, randomNumber(50,100));
+}
+```
+
+And the results of four runs of the code:
+
+![circles with random size, lower and upper limit](https://github.com/makeyourownalgorithmicart/simple.js/blob/master/tutorial/simplejs_tutorial_5.png)
+
+Cool! We can see the circles do have random sizes, but we can also see the circles don't get too small because of the lower limit of **50**.
+
+***
+
+### 7. Package Up Code To Make It Re-Usable
+Sometimes we'll write code that we like so much that we'll want to use it again and again. It would be good if we could **re-use** useful code without having to type it all out again every time we want to use it.
+
+We can do that by packaging up the code and giving it a name. Then, every time we want to *re-use* that code, we just call it by that name.
+
+Look at the following code which draws a small flower at random location, using four small circles as petals.
+
+```
+function draw() {
+	// random location (x,y)
+	var x = randomNumber(800);
+	var y = randomNumber(600);
+
+	// four petals
+	circle(x+10, y, 20);
+	circle(x-10, y, 20);
+	circle(x, y+10, 20);
+	circle(x, y-10, 20);
+}
+```
+
+Let's talk about the code. That `var x = randomNumber(800)` picks a number between **0** and **800** and gives it a name **x**. Whenever we use **x** in the code, it will always be interpreted as the number. Similarly **y** will be a number picked at random between **0** and **600**. 
+
+Those things, **x** and **y** are called **variables**, which is why the code uses `var` to create them.
+
+The next bit of code draws four small circles of size **20** at locations just above, below, to the right and to the left of **(x, y)**. You can see how the **variables** are being used instead of specific numbers for the location of the circles. 
+
+Here's what one run of the code looks like. Another run will put the flower at a different location because the **(x,y)** will be different.
+
+![flower](https://github.com/makeyourownalgorithmicart/simple.js/blob/master/tutorial/simplejs_tutorial_6.png)
+
+others reuse
+
+***
+
+### 8. Draw 100 Randomly Placed Circles
+Let's draw lots of circles. In fact let's draw 100 small circles, all placed randomly on the canvas.
+
+We could do what we did above, and write out **circle()** instructions 100 times. That would be very boring and make our code huge. There must be a better way?
+
+There is a better way. We can ask our computer to repeat a set of instructions as many times as we want.
+
+Have a look at the following:
+
+```
+repeat(5, my_function)
+```
+
+We can work out that the command that tells our computer to get ready to repeat stuff is **repeat()**. You can also see that we tell it how many times to repeat stuff with a number. In the above code we've set this to **5**. That was easy enough.
+
+Where do we put the instructions we want to repeat? You can see in that code something called `my_function`. That's the name of set of instructions we want to repeat. But where are the instructions?
