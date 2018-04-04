@@ -403,4 +403,62 @@ We can see that every single flower is affected by the small change we made to *
 
 ***
 
-### 9. Let's Draw A Row of 1
+### 9. Let's Draw A Row of Lots of Flowers
+This last topic combines both of the last two ideas of functions and repetition.
+
+We want to draw a row of lots of flowers. We want them to start at the horizontal position **100** and repeat up to the horizontal position **600**. We want to place them as close together as possible, but not so close they look too crowded. 
+
+How can we do this? We'll certainly **re-use** that **my_flower()** function that we made before. We'll have to change it because it currently draws flowers at random locations. Even if we got it to draw flowers at specific locations, we don't really want to be writing out lots of my_flower() instructions just to draw lots of flowers. working out the evenly spaced locations would be enough of a pain by itself, never mind the typing.
+
+If only we had an easy way of repeating stuff but keeping a count as we went along, from a starting position to an end position.
+
+Have a look at the following code, and see if you can work out what it does:
+
+```
+repeat(200, 600, 100, my_flower);
+```
+
+This is the **repeat()** instruction we've used above, but this time we're giving it more information through those brackets. We can see the reference to **my_flower**, so we're probably repeating that function, just like before.
+
+What do those three numbers, **200**, **600** and **100** mean? They must control how often we repeat **my_flower()**, but how? The answer is that during the repetitions a count is kept. That count starts at **200**, is increased with every repletion by **100**, until it reaches **600** at which point the repetition ends. 
+
+That may sound complicated do let's look at it another way:
+- count is **200**, **my_flower()** is run, count is increased by **100**
+- count is **300**, **my_flower()** is run, count is increased by **100** 
+- count is **400**, **my_flower()** is run, count is increased by **100** 
+- count is **500**, **my_flower()** is run, count is increased by **100** 
+- count is **600**, **my_flower()** is run for the last time
+
+We can see that **my_flower()** is run a total of **5** times. Notice that we didn't say we wanted **my_flower()** to be run **5** times, but that's what happened. What we did say is that we wanted the count to start at **200**, increase by **100** with every repetition, until it reached **600**.
+
+If we could use that count as the horizontal position of the flowers, then we'd have a row of evenly spaced flowers. Wouldn't it be nice if that count was passed to **my_flower()**? 
+
+It would, and it is. We need to update our definition of **my_flower()** to accept this information, and then use it to work out the location of the flower. Have a look at the following:
+
+```
+function my_flower(x) {
+  // flower is at (x,y)
+  var y = 300;
+
+  // four petals
+  circle(x+10, y, 20);
+  circle(x-10, y, 20);
+  circle(x, y+10, 20);
+  circle(x, y-10, 20);
+}
+```
+
+We can see there is now an **x** inside the brackets when we define the function. That means the function is expecting one piece of information to be passed to it. Inside the function, we have changed the code that works out the flower location. Before **x** and **y** were random numbers. Now **y** is simply set to 300, half way down the canvas. What about **x**? A variable named **x** is created automatically when the function is used, and the value of **x** will be whatever is passed to the function. For example, if we used `my_function(10)` then **x** inside the function will be **10**. 
+
+Let's try this. The following shows just the changed **draw()** function.
+
+```
+function draw() {
+  repeat(200, 600, 100, my_flower);
+}
+```
+
+
+And the result:
+
+![repeat with counter](https://github.com/makeyourownalgorithmicart/simple.js/blob/master/tutorial/simplejs_tutorial_11.png)
