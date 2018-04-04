@@ -1,3 +1,6 @@
+![simplejs logo](https://github.com/makeyourownalgorithmicart/simple.js/blob/master/logo/simplejs_logo.png)
+
+
 This is a tutorial showing how to use the nice things that **simple.js** provides.
 
 
