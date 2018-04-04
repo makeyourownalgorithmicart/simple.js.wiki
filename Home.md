@@ -4,6 +4,9 @@
 **Simple.js** is a library to make **p5js** even easier for new and young coders.
 
 
+***
+
+
 ### Why simple.js?
 More and more people are learning to code, which is great - it's an essential skill to have in this digital era.
 
@@ -19,9 +22,16 @@ highlighted some common barriers, which **simple.js** aims to remove or reduce.
 
 See the other wiki pages for details and explanation for each change.
 
+
+***
+
+
 ### Tutorial
 An easy to follow tutorial is included in the wiki here: 
 - [https://github.com/makeyourownalgorithmicart/simple.js/wiki/Tutorial](https://github.com/makeyourownalgorithmicart/simple.js/wiki/Tutorial)
+
+
+***
 
 
 ### Idea
