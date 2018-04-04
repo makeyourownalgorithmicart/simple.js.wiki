@@ -1,5 +1,9 @@
 This is a tutorial showing how to use the nice things that **simple.js** provides.
 
+
+***
+
+
 ### 1. First Steps
 A **p5js** program always has two sections, like the following:
 
@@ -18,9 +22,75 @@ The **setup()** section is where we put instructions to set up our working envir
 
 The **draw()** section is where we put instructions to actually make our drawing. For example, we might choose to draw a circle or a square on the canvas.
 
+
+***
+
+
+### 2. Create a Canvas
 Let's create a canvas of size 800 wide, and 600 high. To do that we use **createCanvas()** and put the canvas **width** and **height** inside the brackets, like this:
 
 ```
-function setup()
-  createCanvas()
+function setup() {
+  // create a canvas
+  createCanvas(800, 600);
+}
 ```
+
+You can see the **createCanvas()** instruction is placed inside **setup()** because that's where we set things up like the canvas. We haven't made any changes inside **draw()**.
+
+If we save these changes and reload our sketch, our browser won't show anything. The canvas is there, but it's invisible. This is something that **simple.js** can help with. 
+
+We can ask **simple.js** to set some beginner-friendly options in **setup** using the **simple()** instruction like this:
+
+```
+function setup() {
+  // create a canvas
+  createCanvas(800, 600);
+
+  // simple.js defaults
+  simple();
+}
+```
+
+One of the things it does is set the canvas background to a light grey colour so it is visible, but still neutral and not too intrusive.
+
+If we save those changes and reload the sketch we should see the canvas now:
+
+![grey canvas](https://github.com/makeyourownalgorithmicart/simple.js/blob/master/tutorial/simplejs_tutorial_0.png)
+
+We'll see the other things **simple()** does later in this tutorial.
+
+***
+
+### 3. Draw a Circle
+Now that we have a blank canvas, let's draw something. A circle is a simple yet beautiful shape. 
+
+The instruction for drawing a circle is **circle()**. That was easy! 
+
+We do need to say where we want the circle, and what size it needs to be. We need to tell the **circle()** instruction where to pin the centre of the circle on the canvas. The canvas is 800 pixels wide and 600 pixels high, so the middle is at **(400, 300)**. The **circle()** command also expects to be told the **diameter** of the circle. 
+
+Here's the **circle()** command being used to draw a circle of size **200** pixels, centred at **(400, 300)**.
+
+```
+function setup() {
+  // create a canvas
+  createCanvas(800, 600);
+
+  // simple.js defaults
+  simple();
+}
+
+
+function draw() {
+  // draw circle
+  circle(400, 300, 200);
+}
+```
+
+You can see we've put the **circle()** instruction inside the **draw()** section, because that's where we put instructions that actually crate our drawing.
+
+Here's what the results look like:
+
+![circle on canvas](https://github.com/makeyourownalgorithmicart/simple.js/blob/master/tutorial/simplejs_tutorial_1.png)
+
+What a nice circle! You may have noticed this happy circle is filled with a yellow colour and has a nice black outline. These are options that the **simple()** instruction set when we used it earlier.
