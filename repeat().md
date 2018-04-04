@@ -35,6 +35,6 @@ Repeats the supplied function `my_function` passing it a parameter that starts a
 ### Example and Test
 A test sketch demonstrates repeating a function `my_circle` 5 times. 
 
-It also demonstrates the use of the second form of `repeat` with a function `my_square(x)` where x starts from 100, grows by 50, until it reaches 400.
+It also demonstrates the use of the second form of `repeat` with a function `my_square(x)` where `x` starts from 100, grows by 50, until it reaches 400.
 
 [https://github.com/makeyourownalgorithmicart/simple.js/blob/master/examples/sketch_repeat.js](https://github.com/makeyourownalgorithmicart/simple.js/blob/master/examples/sketch_repeat.js)
