@@ -93,4 +93,38 @@ Here's what the results look like:
 
 ![circle on canvas](https://github.com/makeyourownalgorithmicart/simple.js/blob/master/tutorial/simplejs_tutorial_1.png)
 
-What a nice circle! You may have noticed this happy circle is filled with a yellow colour and has a nice black outline. These are options that the **simple()** instruction set when we used it earlier.
+What a nice circle!
+
+You may have noticed this happy circle is filled with a yellow colour and has a nice black outline. These are options that the **simple()** instruction set when we used it earlier.
+
+***
+
+### 4. Draw a Square
+Another simple shape we can draw is a square. You won't be surprised that the instruction for drawing a square is **square()**. 
+
+What information do we need to give to **square()**? Just like the circle, it needs to know where to draw the square, and what its size should be. Unlike the circle, we use the top left corner of the square to say where the square will be placed. The **square()** command expects the size to be the length of the square's side.
+
+Here's the **square()** command being used to draw a square of size **200** with it's top left corner at **(300, 200)**.
+
+```
+function setup() {
+  // create a canvas
+  createCanvas(800, 600);
+
+  // simple.js defaults
+  simple();
+}
+
+
+function draw() {
+  // draw square
+  square(300, 200, 200);
+}
+```
+
+Here's what the result looks like:
+
+![square on canvas](https://github.com/makeyourownalgorithmicart/simple.js/blob/master/tutorial/simplejs_tutorial_2.png)
+
+Nice!
+
