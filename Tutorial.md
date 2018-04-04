@@ -14,4 +14,4 @@ function draw() {
 }
 ```
 
-The two sections 
+These
