@@ -19,11 +19,15 @@ highlighted some common barriers, which **simple.js** aims to remove or reduce.
 
 See the other wiki pages for details and explanation for each change.
 
+### Tutorial
+An easy to follow tutorial is included in the wiki here: 
+- [https://github.com/makeyourownalgorithmicart/simple.js/wiki/Tutorial](https://github.com/makeyourownalgorithmicart/simple.js/wiki/Tutorial)
+
 
 ### Idea
 The idea of this library was due to a helpful suggestion on the issues section of the **p5js** github repository: 
 - [https://github.com/processing/p5.js/issues/2305](https://github.com/processing/p5.js/issues/2305)
 
-Thoughts were blogged:
+Development notes were blogged:
 - [http://makeyourownalgorithmicart.blogspot.co.uk/2018/03/p5-simplejs.html](http://makeyourownalgorithmicart.blogspot.co.uk/2018/03/p5-simplejs.html)
 - [http://makeyourownalgorithmicart.blogspot.co.uk/2018/03/p5-simplejs-update.html](http://makeyourownalgorithmicart.blogspot.co.uk/2018/03/p5-simplejs-update.html)
