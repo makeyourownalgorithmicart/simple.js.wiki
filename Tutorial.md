@@ -462,3 +462,41 @@ function draw() {
 And the result:
 
 ![repeat with counter](https://github.com/makeyourownalgorithmicart/simple.js/blob/master/tutorial/simplejs_tutorial_11.png)
+
+That worked! The flowers are drawn at **x** **200**, **300**, **400**, **500**, and **600**.
+
+Now let's see more of that code power. What happens if we change the amount the count increases from **100** to **50**? While we're at it, let's also change the count's starting value to **100**, and the end to **700**.
+
+Here's the full code:
+
+```
+function setup() {
+  // create a canvas
+  createCanvas(800, 600);
+
+  // simple.js defaults
+  simple();
+}
+
+
+function draw() {
+  // repeat flowers using counter
+  repeat(100, 700, 50, my_flower);
+}
+
+
+function my_flower(x) {
+  // flower is at (x,y)
+  var y = 300;
+
+  // four petals
+  circle(x+10, y, 20);
+  circle(x-10, y, 20);
+  circle(x, y+10, 20);
+  circle(x, y-10, 20);
+}
+```
+
+The results show the how useful **repeat()** with a counter passed to a function can be.
+
+![repeat with changed count](https://github.com/makeyourownalgorithmicart/simple.js/blob/master/tutorial/simplejs_tutorial_12.png)
