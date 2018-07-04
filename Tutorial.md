@@ -29,7 +29,7 @@ The **draw()** section is where we put instructions to actually make our drawing
 
 
 ### 2. Create a Canvas
-Let's create a canvas of size 800 wide, and 600 high. To do that we use **createCanvas()** and put the canvas **width** and **height** inside the brackets, like this:
+Let's create a canvas of size 800 wide, and 600 high. Normally, we would use **createCanvas()** and put the canvas **width** and **height** inside the brackets, like this:
 
 ```
 function setup() {
@@ -46,23 +46,18 @@ We can ask **simple.js** to set some beginner-friendly options in **setup()** us
 
 ```
 function setup() {
-  // create a canvas
-  createCanvas(800, 600);
-
   // simple.js defaults
   simple();
 }
 ```
 
-One of the things it does is set the canvas background to a light grey colour so it is visible, but still neutral and not too intrusive.
+One of the things it does is create a canvas of size 800 by 600 and set the canvas background to a light grey colour so it is visible, but still neutral and not too intrusive.
 
 If we save those changes and reload the sketch we should see the canvas now:
 
 ![grey canvas](https://github.com/makeyourownalgorithmicart/simple.js/blob/master/tutorial/simplejs_tutorial_0.png)
 
 We'll see the other things **simple()** does later in this tutorial.
-
-Note: since release v1.1 **simple()** creates a default 800x600 canvas
 
 ***
 
@@ -77,9 +72,6 @@ Here's the **circle()** command being used to draw a circle of size **200** pixe
 
 ```
 function setup() {
-  // create a canvas
-  createCanvas(800, 600);
-
   // simple.js defaults
   simple();
 }
@@ -111,9 +103,6 @@ Here's the **square()** command being used to draw a square of size **200** with
 
 ```
 function setup() {
-  // create a canvas
-  createCanvas(800, 600);
-
   // simple.js defaults
   simple();
 }
@@ -145,9 +134,6 @@ You can see the **randomNumber()** instruction being used where the **circle()**
 
 ```
 function setup() {
-  // create a canvas
-  createCanvas(800, 600);
-
   // simple.js defaults
   simple();
 }
@@ -198,9 +184,6 @@ Here's the full program:
 
 ```
 function setup() {
-	// create a canvas
-	createCanvas(800, 600);
-
 	// simple.js defaults
 	simple();
 }
@@ -280,9 +263,6 @@ To use this new **my_flower()** function we just use its name whenever we want t
 
 ```
 function setup() {
-  // create a canvas
-  createCanvas(800, 600);
-
   // simple.js defaults
   simple();
 }
@@ -357,9 +337,6 @@ The power of coding is starting show itself. To draw **100** flowers we simply c
 
 ```
 function setup() {
-  // create a canvas
-  createCanvas(800, 600);
-
   // simple.js defaults
   simple();
 }
@@ -476,9 +453,6 @@ Here's the full code:
 
 ```
 function setup() {
-  // create a canvas
-  createCanvas(800, 600);
-
   // simple.js defaults
   simple();
 }
