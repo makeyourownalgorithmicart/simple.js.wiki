@@ -62,6 +62,8 @@ If we save those changes and reload the sketch we should see the canvas now:
 
 We'll see the other things **simple()** does later in this tutorial.
 
+Note: since release v1.1 **simple()** creates a default 800x600 canvas
+
 ***
 
 ### 3. Draw a Circle
