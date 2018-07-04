@@ -23,6 +23,7 @@ function setup() {
 ```
 
 Currently this does the following:
+* creates a default canvas `createCanvas(800,600)`
 * sets `noLoop()`
 * sets `strokeWeight(2)`
 * sets `background('lightgrey')`
