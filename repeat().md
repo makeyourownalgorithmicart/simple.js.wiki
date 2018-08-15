@@ -53,3 +53,7 @@ It also demonstrates the use of the second form of `repeat` with a function `my_
 There is also a demonstration of a nested loop, with a grid of circles being drawn by a function `my_blob(x, y)` where `x` and `y` range over all combinations from 100 to 200 in steps of 20.
 
 [https://github.com/makeyourownalgorithmicart/simple.js/blob/master/examples/sketch_repeat.js](https://github.com/makeyourownalgorithmicart/simple.js/blob/master/examples/sketch_repeat.js)
+
+This image produced by the example code illustrates the three forms of `repeat`.
+
+![](https://github.com/makeyourownalgorithmicart/simple.js/blob/master/wiki_images/three_forms_of_repeat_simplejs.png)
