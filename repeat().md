@@ -32,9 +32,24 @@ Repeats the supplied function `my_function` passing it a parameter that starts a
 ***
 
 
+### Nested Loops
+There is a third form of the `repeat()` command to support nested loops.
+
+```
+repeat(outerloop_start, outerloop_end, outerloop_step, innerloop_start, innerloop_end, innerloop_step, my_function)
+```
+This form runs an outer loop which has a counter starting at `outerloop_start`, increasing by `outerloop_step`, until it reaches `outerloop_end`. 
+For each of these loops, an inner loop is also run, with an inner loop counter starting at `innerloop_start`, increasing by `innerloop_step`, until it reaches `innerloop_end`. 
+The supplied function `my_function` is passed both counters as parameters. The parameter values will include the start and end values. The supplied `my_function` must accept two parameters, these loop counters, which it can choose to use or ignore. 
+
+***
+
+
 ### Example and Test
 A test sketch demonstrates repeating a function `my_circle` 5 times. 
 
 It also demonstrates the use of the second form of `repeat` with a function `my_square(x)` where `x` starts from 100, grows by 50, until it reaches 400.
+
+There is also a demonstration of a nested loop, with a grid of circles being drawn by a function `my_blob(x, y)` where `x` and `y` range over all combinations from 100 to 200 in steps of 20.
 
 [https://github.com/makeyourownalgorithmicart/simple.js/blob/master/examples/sketch_repeat.js](https://github.com/makeyourownalgorithmicart/simple.js/blob/master/examples/sketch_repeat.js)
