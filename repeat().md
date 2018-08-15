@@ -16,7 +16,7 @@ It isn't possible to implement this easily in Javascript sadly do we'll have to 
 
 
 ### Details
-There are two forms of the `repeat()` command.
+There are two basic forms of the `repeat()` command.
 
 ```
 repeat(n, my_function)
