@@ -16,7 +16,7 @@ However, as nice as **p5js** is, my (limited) experience teaching
 
 * artists new to coding
 * young coders
-* technology shy adults
+* technology-shy adults
 
 highlighted some common barriers, which **simple.js** aims to remove or reduce.
 
