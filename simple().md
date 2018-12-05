@@ -28,6 +28,7 @@ Currently this does the following:
 * sets `strokeWeight(2)`
 * sets `background('lightgrey')`
 * sets `fill('yellow')`
+* sets `angleMode(DEGREES)`
 
 
 ***
