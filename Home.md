@@ -41,3 +41,11 @@ The idea of this library was due to a helpful suggestion on the issues section o
 Development notes were blogged:
 - [http://makeyourownalgorithmicart.blogspot.co.uk/2018/03/p5-simplejs.html](http://makeyourownalgorithmicart.blogspot.co.uk/2018/03/p5-simplejs.html)
 - [http://makeyourownalgorithmicart.blogspot.co.uk/2018/03/p5-simplejs-update.html](http://makeyourownalgorithmicart.blogspot.co.uk/2018/03/p5-simplejs-update.html)
+
+
+***
+
+
+### Children using simple.js
+
+![coderdojo cornwall](https://github.com/makeyourownalgorithmicart/simple.js/blob/master/wiki_images/IMG_20181124_150906-01.jpg)
