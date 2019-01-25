@@ -1,3 +1,14 @@
+### Update: circle() removed from simple.js
+
+The circle() instruction no longer needs to be provided by simple.js as it has been introduced by [p5js 0.7.3](https://github.com/processing/p5.js/releases/tag/0.7.3).
+
+This is good news as the p5js project has recognised the need to make the language more accessible to younger and non-technical newcomers to creative coding.
+
+
+***
+
+
+
 ### Why?
 Some learners find the word **ellipse** a little off-putting. The youngest children know what a **circle** is, but not all of them will know what an ellipse is.
 
